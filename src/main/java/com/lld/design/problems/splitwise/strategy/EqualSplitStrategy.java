@@ -1,19 +1,20 @@
 package com.lld.design.problems.splitwise.strategy;
 
-import org.nailyourinterview.lld.splitwise.model.Split;
-import org.nailyourinterview.lld.splitwise.model.User;
+import LLD_Design.problems.splitwise.models.User;
 
-import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
-public class EqualSplitStrategy implements SplitStrategy {
-    public List<Split> split(double totalAmount, List<User> participants, Map<User, Double> metadata) {
-        double share = totalAmount / participants.size();
-        List<Split> splits = new ArrayList<>();
-        for (User user : participants) {
-            splits.add(new Split(user, share));
+public class EqualSplitStrategy implements SplitStrategy{
+    @Override
+    public Map<User, Double> calculateSplit(double totalAmount, Set<User> users, Map<User, Double> inputData) {
+        Map<User, Double> result = new HashMap<>();
+        double share = totalAmount/users.size();
+        for (User user:users ){
+            result.put(user,share);
         }
-        return splits;
+        return result;
     }
 }
