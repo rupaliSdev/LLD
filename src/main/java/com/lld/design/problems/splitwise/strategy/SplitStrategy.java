@@ -1,14 +1,11 @@
 package com.lld.design.problems.splitwise.strategy;
 
-import LLD_Design.problems.splitwise.models.User;
+import org.nailyourinterview.lld.splitwise.model.Split;
+import org.nailyourinterview.lld.splitwise.model.User;
 
 import java.util.List;
 import java.util.Map;
-import java.util.Set;
 
 public interface SplitStrategy {
-
-    Map<User ,Double> calculateSplit(double totalAmount,
-                                     Set<User> users,
-                                     Map<User,Double>inputData);
+    List<Split> split(double totalAmount, List<User> participants, Map<User, Double> metadata);
 }
