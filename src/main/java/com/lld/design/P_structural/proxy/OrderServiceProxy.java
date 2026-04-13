@@ -1,6 +1,6 @@
 package com.lld.design.P_structural.proxy;
 
-import LLD_Design.problems.HMS.Order;
+import com.lld.design.problems.HMS.Order;
 
 import java.util.HashMap;
 import java.util.Map;

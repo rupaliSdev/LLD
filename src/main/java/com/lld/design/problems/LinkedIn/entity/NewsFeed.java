@@ -1,6 +1,6 @@
 package com.lld.design.problems.LinkedIn.entity;
 
-import LLD_Design.problems.LinkedIn.startegy.FeedSortingStrategy;
+import com.lld.design.problems.LinkedIn.startegy.FeedSortingStrategy;
 
 import java.util.List;
 

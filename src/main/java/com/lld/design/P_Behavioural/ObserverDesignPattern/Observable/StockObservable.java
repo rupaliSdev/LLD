@@ -1,6 +1,6 @@
 package com.lld.design.P_Behavioural.ObserverDesignPattern.Observable;
 
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observer.NotificationAlertObserver;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observer.NotificationAlertObserver;
 
 
 

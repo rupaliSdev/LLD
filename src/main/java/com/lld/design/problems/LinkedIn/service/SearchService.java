@@ -1,6 +1,6 @@
 package com.lld.design.problems.LinkedIn.service;
 
-import LLD_Design.problems.LinkedIn.entity.Member;
+import com.lld.design.problems.LinkedIn.entity.Member;
 
 import java.util.List;
 

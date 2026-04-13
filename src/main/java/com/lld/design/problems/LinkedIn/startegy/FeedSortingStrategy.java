@@ -1,6 +1,6 @@
 package com.lld.design.problems.LinkedIn.startegy;
 
-import LLD_Design.problems.LinkedIn.entity.Post;
+import com.lld.design.problems.LinkedIn.entity.Post;
 
 import java.util.List;
 

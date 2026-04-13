@@ -1,7 +1,7 @@
 package com.lld.design.problems.LinkedIn.service;
 
-import LLD_Design.problems.LinkedIn.entity.Member;
-import LLD_Design.problems.LinkedIn.entity.Notification;
+import com.lld.design.problems.LinkedIn.entity.Member;
+import com.lld.design.problems.LinkedIn.entity.Notification;
 
 public class NotificationService {
     public void sendNotification(Member member, Notification notification) {
