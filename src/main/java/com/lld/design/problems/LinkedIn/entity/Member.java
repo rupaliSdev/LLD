@@ -1,6 +1,6 @@
 package com.lld.design.problems.LinkedIn.entity;
 
-import LLD_Design.problems.LinkedIn.Observer.NotificationObserver;
+import com.lld.design.problems.LinkedIn.Observer.NotificationObserver;
 
 import java.util.ArrayList;
 import java.util.HashSet;

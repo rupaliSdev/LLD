@@ -1,12 +1,12 @@
 package com.lld.design.problems.LinkedIn;
 
-import LLD_Design.problems.LinkedIn.entity.Member;
-import LLD_Design.problems.LinkedIn.entity.Post;
-import LLD_Design.problems.LinkedIn.service.ConnectionService;
-import LLD_Design.problems.LinkedIn.service.NewsFeedService;
-import LLD_Design.problems.LinkedIn.service.NotificationService;
-import LLD_Design.problems.LinkedIn.service.SearchService;
-import LLD_Design.problems.LinkedIn.startegy.ChronologicalSortStrategy;
+import com.lld.design.problems.LinkedIn.entity.Member;
+import com.lld.design.problems.LinkedIn.entity.Post;
+import com.lld.design.problems.LinkedIn.service.ConnectionService;
+import com.lld.design.problems.LinkedIn.service.NewsFeedService;
+import com.lld.design.problems.LinkedIn.service.NotificationService;
+import com.lld.design.problems.LinkedIn.service.SearchService;
+import com.lld.design.problems.LinkedIn.startegy.ChronologicalSortStrategy;
 
 import java.time.LocalDateTime;
 import java.util.List;

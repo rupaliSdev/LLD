@@ -5,85 +5,86 @@ public class DecoratorDemo {
     //Decorator = Feature wrapping
     public static void main(String[] args) {
         //order a simple coffee
-        Coffee coffee= new SimpleCoffee();
-        double cost = coffee.getCost();
-        System.out.println(coffee.getDescription()+" cost:"+coffee.getCost());
+        Coffee coffee = new SugerCoffee(new MilkCoffee(new SimpleCoffee()));
+        System.out.println(coffee.getCost());
 
-        coffee= new Milk(coffee);
-        cost = coffee.getCost();
-        System.out.println(coffee.getDescription()+" cost:"+coffee.getCost());
-        coffee= new Sugar(coffee);
-        System.out.println(coffee.getDescription()+" cost:"+coffee.getCost());
+
     }
 
-    public static interface Coffee {
+    interface Coffee {
 
         double getCost();
         String getDescription();
-    }
 
-    public static class CoffeeDecorator implements Coffee {
-
-        Coffee decorateCoffee;
-
-        public CoffeeDecorator(Coffee decorateCoffee) {
-            this.decorateCoffee = decorateCoffee;
-        }
-
-        @Override
-        public double getCost() {
-            return decorateCoffee.getCost();
-        }
-
-        @Override
-        public String getDescription() {
-            return decorateCoffee.getDescription();
-        }
     }
 
     static class SimpleCoffee implements Coffee {
+
         @Override
         public double getCost() {
-            return 1.0;
+            return 50.00;
         }
 
         @Override
         public String getDescription() {
-            return "Simple coffee";
+            return "Simple Coffee";
         }
     }
 
-    public static class Milk extends CoffeeDecorator {
-        public Milk(Coffee decorateCoffee) {
-            super(decorateCoffee);
+    abstract static class CoffeeDecorator implements  Coffee{
+
+        Coffee coffee;
+
+        public CoffeeDecorator(Coffee coffee) {
+            this.coffee = coffee;
         }
 
         @Override
         public double getCost() {
-            double cost = super.getCost();
-            return super.getCost()+.5;
+            return coffee.getCost();
         }
 
         @Override
         public String getDescription() {
-            return super.getDescription() +", milk";
+            return coffee.getDescription();
         }
-    }
 
-    static class Sugar extends CoffeeDecorator {
-        public Sugar(Coffee coffee) {
+
+
+    }
+    static class MilkCoffee extends CoffeeDecorator {
+
+
+
+        public MilkCoffee(Coffee coffee) {
             super(coffee);
         }
 
         @Override
         public double getCost() {
-            return super.getCost() + 0.2;
+            return super.getCost()+ 20.00;
         }
 
         @Override
         public String getDescription() {
-            return super.getDescription() + ", sugar";
+            return "milk Cofffee";
+        }
+    }
+
+
+    public static class SugerCoffee extends CoffeeDecorator {
+        public SugerCoffee(Coffee coffee) {
+            super(coffee);
         }
 
+        @Override
+        public double getCost() {
+            return super.getCost()+5.0;
+        }
+
+        @Override
+        public String getDescription() {
+            return "suger added";
+        }
     }
 }

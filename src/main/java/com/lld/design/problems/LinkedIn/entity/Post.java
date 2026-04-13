@@ -1,6 +1,7 @@
 package com.lld.design.problems.LinkedIn.entity;
 
-import LLD_Design.problems.LinkedIn.Observer.Subject;
+import com.lld.design.problems.LinkedIn.Observer.Subject;
+
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -24,19 +25,19 @@ public class Post extends Subject {
         this.addObserver(author);
     }
 
-    public void addLike(Member member){
+    public void addLike(Member member) {
         likes.add(new Like(member));
         String notificationContent = member.getName() + " liked your post.";
 
-        Notification notification = new Notification(author.getId(),NotificationType.POST_LIKE,notificationContent);
+        Notification notification = new Notification(author.getId(), NotificationType.POST_LIKE, notificationContent);
         notifyObservers(notification);
     }
 
-    public void addComment(Member member,String text){
-        comments.add(new Comment(member,text));
-        String notificationContent = member.getName() + " commented on your post. \""+ text + "\"";
+    public void addComment(Member member, String text) {
+        comments.add(new Comment(member, text));
+        String notificationContent = member.getName() + " commented on your post. \"" + text + "\"";
 
-        Notification notification = new Notification(author.getId(),NotificationType.POST_LIKE,notificationContent);
+        Notification notification = new Notification(author.getId(), NotificationType.POST_LIKE, notificationContent);
         notifyObservers(notification);
     }
 

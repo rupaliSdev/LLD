@@ -1,7 +1,7 @@
 package com.lld.design.problems.splitwise.strategy;
 
 
-import LLD_Design.problems.splitwise.models.User;
+import com.lld.design.problems.splitwise.models.User;
 
 import java.util.List;
 import java.util.Map;

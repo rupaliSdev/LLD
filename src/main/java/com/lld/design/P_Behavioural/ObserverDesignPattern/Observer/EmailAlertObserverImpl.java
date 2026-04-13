@@ -1,6 +1,6 @@
 package com.lld.design.P_Behavioural.ObserverDesignPattern.Observer;
 
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observable.StockObservable;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observable.StockObservable;
 
 public class EmailAlertObserverImpl implements NotificationAlertObserver {
 

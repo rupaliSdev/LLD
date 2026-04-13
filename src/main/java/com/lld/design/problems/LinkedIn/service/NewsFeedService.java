@@ -1,9 +1,9 @@
 package com.lld.design.problems.LinkedIn.service;
 
-import LLD_Design.problems.LinkedIn.entity.Member;
-import LLD_Design.problems.LinkedIn.entity.NewsFeed;
-import LLD_Design.problems.LinkedIn.entity.Post;
-import LLD_Design.problems.LinkedIn.startegy.ChronologicalSortStrategy;
+import com.lld.design.problems.LinkedIn.entity.Member;
+import com.lld.design.problems.LinkedIn.entity.NewsFeed;
+import com.lld.design.problems.LinkedIn.entity.Post;
+import com.lld.design.problems.LinkedIn.startegy.ChronologicalSortStrategy;
 
 import java.util.ArrayList;
 import java.util.List;

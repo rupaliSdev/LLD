@@ -1,7 +1,10 @@
 package com.lld.design.problems.splitwise.services;
 
 
-import com.lld.design.problems.splitwise.models.*;
+import com.lld.design.problems.splitwise.models.Expense;
+import com.lld.design.problems.splitwise.models.Group;
+import com.lld.design.problems.splitwise.models.SplitType;
+import com.lld.design.problems.splitwise.models.User;
 import com.lld.design.problems.splitwise.strategy.SplitStrategy;
 import com.lld.design.problems.splitwise.strategy.SplitStrategyFactory;
 
@@ -13,15 +16,15 @@ import java.util.Set;
 
 public class ExpenseService {
 
-    public Expense createExpense(  String id,
-                                     String description,
-                                     User createdBy,
-                                     Group group,
-                                     double totalAmount,
-                                     Map<User, Double> paidAmounts,
-                                     SplitType splitType,
-                                     Set<User> splitUsers,
-                                     Map<User, Double> inputData){
+    public Expense createExpense(String id,
+                                 String description,
+                                 User createdBy,
+                                 Group group,
+                                 double totalAmount,
+                                 Map<User, Double> paidAmounts,
+                                 SplitType splitType,
+                                 Set<User> splitUsers,
+                                 Map<User, Double> inputData){
 
 
         SplitStrategy strategy = SplitStrategyFactory.getStrategy(splitType);

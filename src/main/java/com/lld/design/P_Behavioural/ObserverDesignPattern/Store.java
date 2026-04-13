@@ -1,10 +1,10 @@
 package com.lld.design.P_Behavioural.ObserverDesignPattern;
 
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observable.IphoneObserverImpl;
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observable.StockObservable;
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observer.EmailAlertObserverImpl;
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observer.MobileAlertObserverImpl;
-import LLD_Design.P_Behavioural.ObserverDesignPattern.Observer.NotificationAlertObserver;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observable.IphoneObserverImpl;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observable.StockObservable;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observer.EmailAlertObserverImpl;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observer.MobileAlertObserverImpl;
+import com.lld.design.P_Behavioural.ObserverDesignPattern.Observer.NotificationAlertObserver;
 
 public class Store {
     public static void main(String[] args) {
