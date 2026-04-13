@@ -1,6 +1,8 @@
 package com.lld.design.problems.LinkedIn.service;
 
-import LLD_Design.problems.LinkedIn.entity.*;
+import com.lld.design.problems.LinkedIn.entity.*;
+import com.lld.design.problems.LinkedIn.entity.Connection;
+import com.lld.design.problems.LinkedIn.entity.Member;
 
 import java.util.Map;
 import java.util.UUID;

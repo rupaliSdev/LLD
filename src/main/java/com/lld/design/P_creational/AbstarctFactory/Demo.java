@@ -28,7 +28,7 @@ interface Database {
     void connect();
 }
 
-class AWSEc2 implements ComputeInstance{
+class AWSEc2 implements ComputeInstance {
 
     @Override
     public void start() {
@@ -36,14 +36,15 @@ class AWSEc2 implements ComputeInstance{
     }
 }
 
-class AWSS3 implements StorageBucket{
+class AWSS3 implements StorageBucket {
 
     @Override
     public void store(String file) {
         System.out.println("aws storage");
     }
 }
-class AWSRDS implements Database{
+
+class AWSRDS implements Database {
 
     @Override
     public void connect() {
@@ -52,7 +53,7 @@ class AWSRDS implements Database{
 }
 
 
-class AzureVM implements ComputeInstance{
+class AzureVM implements ComputeInstance {
 
     @Override
     public void start() {
@@ -60,14 +61,15 @@ class AzureVM implements ComputeInstance{
     }
 }
 
-class AzureBlob implements StorageBucket{
+class AzureBlob implements StorageBucket {
 
     @Override
     public void store(String file) {
         System.out.println("AzureBlob");
     }
 }
-class AzureSQL implements Database{
+
+class AzureSQL implements Database {
 
     @Override
     public void connect() {
@@ -83,6 +85,7 @@ interface CloudFactory {
 
     Database createDatabase();
 }
+
 class AwsFactory implements CloudFactory {
 
     public ComputeInstance createCompute() {
