@@ -21,7 +21,7 @@ public class SingletonDemo {
         throw new CloneNotSupportedException();
     }
     // 3. Lazy + Thread-safe + Double-checked locking
-    public static synchronized SingletonDemo getInstance(){
+    public static SingletonDemo getInstance(){
 
         if(instance==null){
             synchronized (SingletonDemo.class){

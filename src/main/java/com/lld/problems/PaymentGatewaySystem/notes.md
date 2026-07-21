@@ -28,3 +28,5 @@ USER -> proxy (handles retry)-> PG
 
 PaymentGateway
 IBankingSystem ibs
+
+![UML.png](../../../../../../../../Low-Level-Design-Course/Lecture%2011/UML.png)

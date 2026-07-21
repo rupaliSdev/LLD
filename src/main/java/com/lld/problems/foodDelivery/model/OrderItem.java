@@ -8,8 +8,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @RequiredArgsConstructor
-@NoArgsConstructor
-public class OrderItem  extends BaseModel{
+public class OrderItem extends BaseModel {
     FoodItems foodItem;
     int count;
 }
